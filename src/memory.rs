@@ -1,6 +1,7 @@
 /// Memory representation: vector indexed by 32-bit identifiers.
 /// Each entry is Option<Vec<u32>>; None means unmapped.
 #[derive(Debug, Clone)]
+
 pub struct Memory {
     segments: Vec<Option<Vec<u32>>>,
     free_ids: Vec<u32>,

@@ -4,7 +4,6 @@ pub mod loader;
 pub mod memory;
 pub mod ops;
 pub mod registers;
-pub mod bitpack;
 
 
 use std::io::{Read, Write};
